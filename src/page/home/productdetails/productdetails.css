@@ -1,0 +1,142 @@
+:root{
+  --main-color:#0090f0;
+  --p-color:#7b7b7b;
+  --bg-color:#f3f3f3;
+  --white-color:#fff;
+  --color-heading:#253237;
+  --border-color:#d6d6d6d5;
+
+}
+.itemdetails{
+    padding: 50px 0 50px;
+}
+.itemdetails .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.itemdetails .container .imgsitem{
+margin-right: 30px;
+
+}
+.itemdetails .container .imgsitem .bigimg{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.itemdetails .container .imgsitem .bigimg img{
+    max-height: 450px;
+    width: auto;
+}
+
+.itemdetails .container .imgsitem .smallimg{
+    display: flex;
+    justify-content: space-between;
+    cursor: pointer;
+}
+.itemdetails .container .imgsitem .smallimg .divsmimg{
+     width: 24%; 
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.itemdetails .container .imgsitem .smallimg .divsmimg img{
+   width: auto;
+max-height:150px ;
+object-fit: cover;
+
+}
+.itemdetails .container .detailsitem{
+    width: 58%;
+}
+.itemdetails .container .detailsitem .name{
+    margin-bottom: 30px;
+    color: var(--main-color);
+}
+.itemdetails .container .detailsitem .stars{
+ margin: 15px 0;
+    display: flex;
+    gap: 5px;
+}
+.itemdetails .container .detailsitem .stars svg{
+    fill: #f8d941;
+    font-size: 20px;
+}
+.itemdetails .container .detailsitem .price{
+    font-size: 22px;
+    margin:20px 0 ;
+
+}
+.itemdetails .container .detailsitem h5{
+    font-weight: 500;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+.itemdetails .container .detailsitem .desc{
+    line-height: 1.5;
+}
+.itemdetails .container .detailsitem .stock{
+    font-size: 20px;
+    margin-top: 20px;
+}
+.itemdetails .container .detailsitem .btn{
+    font-size: 16px;
+    border-radius: 2px;
+    padding: 12px 15px;
+    border: 1px solid var(--main-color);
+    transition: 0.3s ease-in-out;
+}
+.itemdetails .container .detailsitem .btn.incart{
+    background-color: transparent;
+    color: var(--main-color);
+  pointer-events: none;
+}
+.itemdetails .container .detailsitem .icons{
+
+    display: flex;
+    margin: 20px 0;
+    gap: 10px;
+
+}
+.itemdetails .container .detailsitem .icons span:hover{
+    background-color: var(--main-color);
+}
+.itemdetails .container .detailsitem .icons span{
+    width: 40px;
+    height: 40px;
+    background-color: var(--bg-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 100%;
+    cursor: pointer;   
+     transition: all 0.3s ease;
+}
+.itemdetails .container .detailsitem .icons svg:hover{
+    fill: var(--white-color);
+      transition: all 0.3s ease;
+}
+.itemdetails .container .detailsitem .icons svg{
+    font-size: 20px;
+
+
+}
+
+.loadingitem .itemdetails .imgsitem{
+    height: 600px;
+
+}
+.loadingitem  .detailsitem{
+    height: 600px;
+
+    padding-top: 100px;
+
+}
+.loadingitem h5{
+
+    margin-bottom: 50px;
+    height: 30px;
+
+}
