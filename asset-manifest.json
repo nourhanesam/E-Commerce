@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/E-Commerce/static/css/main.214fd6bc.css",
+    "main.js": "/E-Commerce/static/js/main.c5e6b954.js",
+    "index.html": "/E-Commerce/index.html",
+    "main.214fd6bc.css.map": "/E-Commerce/static/css/main.214fd6bc.css.map",
+    "main.c5e6b954.js.map": "/E-Commerce/static/js/main.c5e6b954.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.214fd6bc.css",
+    "static/js/main.c5e6b954.js"
+  ]
+}
